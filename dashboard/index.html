@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>YouYouClean — Tableau de bord Instagram</title>
+<style>
+:root{--r:#e1251b;--n:#0a0a0b;--b:#fff;--g:#8b8b90;--l:#1a1a1d;--line:#2a2a2e;--up:#3fb950;--down:#e1251b}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--n);color:var(--b);font:15px/1.45 Inter,system-ui,-apple-system,Segoe UI,Roboto,sans-serif;padding:20px;max-width:1180px;margin:auto}
+h1{font:700 26px/1.1 Oswald,Impact,system-ui;text-transform:uppercase;letter-spacing:.5px}
+h1 b{color:var(--r)}
+h2{font:700 17px Oswald,system-ui;text-transform:uppercase;letter-spacing:.6px;margin:30px 0 10px;color:#ddd}
+.meta{color:var(--g);font-size:13px;margin-top:6px}
+.tabs{display:flex;gap:6px;margin:18px 0 6px}
+.tabs button{background:var(--l);color:#ccc;border:1px solid var(--line);border-radius:999px;padding:7px 16px;font:600 14px inherit;cursor:pointer}
+.tabs button.on{background:var(--r);border-color:var(--r);color:#fff}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(165px,1fr));gap:10px}
+.kpi{background:var(--l);border:1px solid var(--line);border-radius:14px;padding:14px}
+.kpi .l{color:var(--g);font-size:12.5px}
+.kpi .v{font:700 28px Oswald,system-ui;margin-top:2px}
+.kpi .d{font-size:13px;margin-top:2px}
+.up{color:var(--up)}.down{color:var(--down)}.flat{color:var(--g)}
+.na{color:var(--g);font-size:12px}
+.card{background:var(--l);border:1px solid var(--line);border-radius:14px;padding:14px;overflow:auto}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+@media(max-width:780px){.grid2{grid-template-columns:1fr}}
+svg text{fill:#9a9aa0;font:11px Inter,system-ui}
+table{width:100%;border-collapse:collapse;font-size:13.5px}
+th{text-align:left;color:var(--g);font-weight:600;padding:6px 8px;border-bottom:1px solid var(--line);white-space:nowrap;cursor:pointer}
+td{padding:7px 8px;border-bottom:1px solid #1f1f23;white-space:nowrap}
+td.t{white-space:normal;min-width:180px}
+tr.best td{background:rgba(225,37,27,.12)}
+.bar{height:8px;background:var(--r);border-radius:4px}
+ul.act{list-style:none}
+ul.act li{padding:10px 12px;border-left:4px solid var(--r);background:var(--l);border-radius:8px;margin-bottom:8px}
+.legend{display:flex;gap:14px;font-size:12.5px;color:#bbb;margin-bottom:6px}
+.legend i{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:5px;vertical-align:-1px}
+.foot{color:var(--g);font-size:12px;margin-top:28px}
+</style></head><body>
+<h1>YOUYOU<b>_CLEAN</b> · tableau de bord</h1>
+<div class="meta" id="meta"></div>
+<div class="tabs" id="tabs"><button data-p="7" class="on">7 jours</button><button data-p="30">30 jours</button><button data-p="90">90 jours</button></div>
+<div class="meta" id="pnote"></div>
+<div class="kpis" id="kpis"></div>
+
+<h2>Actions prioritaires</h2><ul class="act" id="actions"></ul>
+
+<h2>Portée quotidienne du compte</h2>
+<div class="card"><div class="legend"><span><i style="background:#e1251b"></i>non-abonnés</span><span><i style="background:#8b8b90"></i>abonnés</span></div><div id="chReach"></div></div>
+
+<div class="grid2">
+ <div><h2>Vues quotidiennes</h2><div class="card"><div id="chViews"></div></div></div>
+ <div><h2>Nouveaux abonnés / jour</h2><div class="card"><div id="chFol"></div></div></div>
+</div>
+
+<h2>Reels — performances</h2>
+<div class="card"><table id="reels"></table><div class="meta">Âges différents : comparer à âge égal (bilans du soir). Ligne rouge = meilleure portée. Cliquer un en-tête pour trier.</div></div>
+
+<div class="grid2">
+ <div><h2>Meilleurs sujets (portée moyenne)</h2><div class="card" id="cats"></div></div>
+ <div><h2>Meilleures heures de publication</h2><div class="card" id="hours"></div></div>
+</div>
+
+<div class="grid2">
+ <div><h2>Stories</h2><div class="card" id="stories"></div></div>
+ <div><h2>Expérimentations</h2><div class="card" id="exps"></div></div>
+</div>
+
+<div class="foot" id="foot"></div>
+<script>
+const fmt=n=>n==null?'—':Math.round(n).toLocaleString('fr-FR');
+const pct=x=>x==null?'—':(x*100).toFixed(1).replace('.',',')+' %';
+function line(el,dates,series,{h=200,stack=false}={}){
+ const W=Math.max(320,el.clientWidth||700),P=34,n=dates.length;if(!n){el.innerHTML='<div class="na">aucune donnée</div>';return}
+ const tot=dates.map((_,i)=>stack?series.reduce((s,se)=>s+(se.v[i]||0),0):Math.max(...series.map(se=>se.v[i]||0)));
+ const max=Math.max(1,...tot),x=i=>P+(n==1?0:i*(W-P-8)/(n-1)),y=v=>h-22-(v/max)*(h-34);
+ let s=`<svg width="${W}" height="${h}">`;
+ for(let k=0;k<=3;k++){const v=max*k/3;s+=`<line x1="${P}" x2="${W-4}" y1="${y(v)}" y2="${y(v)}" stroke="#2a2a2e"/><text x="2" y="${y(v)+4}">${fmt(v)}</text>`}
+ let base=dates.map(()=>0);
+ series.forEach(se=>{const top=se.v.map((v,i)=>(stack?base[i]:0)+(v||0));
+  if(stack){const pts=top.map((v,i)=>`${x(i)},${y(v)}`).concat(base.map((v,i)=>`${x(i)},${y(v)}`).reverse()).join(' ');s+=`<polygon points="${pts}" fill="${se.c}" opacity=".85"/>`}
+  else s+=`<polyline fill="none" stroke="${se.c}" stroke-width="2.5" points="${top.map((v,i)=>`${x(i)},${y(v)}`).join(' ')}"/>`;
+  base=top});
+ const step=Math.ceil(n/8);dates.forEach((d,i)=>{if(i%step==0||i==n-1)s+=`<text x="${x(i)-14}" y="${h-4}">${d.slice(8,10)}/${d.slice(5,7)}</text>`});
+ el.innerHTML=s+'</svg>'}
+function bars(el,rows){const m=Math.max(...rows.map(r=>r[1]));el.innerHTML='<table>'+rows.map(r=>`<tr><td class="t">${r[0]}</td><td style="width:45%"><div class="bar" style="width:${100*r[1]/m}%"></div></td><td>${fmt(r[1])}</td><td class="na">${r[2]||''}</td></tr>`).join('')+'</table>'}
+fetch('data.json?'+Date.now()).then(r=>r.json()).then(D=>{
+ document.getElementById('meta').textContent=`Mis à jour : ${D.maj} · Source : ${D.source}`;
+ const acc=D.compte;let P=7;
+ const sum=(a,k)=>a.reduce((s,r)=>s+(r[k]||0),0);
+ function draw(){
+  const have=acc.length,ok=P<=have;
+  document.getElementById('pnote').textContent=ok?'':`Historique disponible : ${have} jours seulement (essai Windsor) — affichage des ${have} derniers jours, pas de comparaison.`;
+  const cur=acc.slice(-Math.min(P,have)),prev=ok&&2*P<=have?acc.slice(-2*P,-P):null;
+  const K=[['Portée (somme/jour)','portee'],['Portée non-abonnés','portee_non_abonnes'],['Vues','vues'],['Nouveaux abonnés','nouveaux_abonnes'],['Partages','partages'],['Enregistrements','enregistrements'],['Taps coordonnées','taps_coordonnees']];
+  document.getElementById('kpis').innerHTML=K.map(([l,k])=>{const c=sum(cur,k);let d='<span class="na">période précédente indisponible</span>';
+   if(prev){const p=sum(prev,k),e=p?((c-p)/p):null;d=e==null?'<span class="flat">—</span>':`<span class="${e>0.02?'up':e<-0.02?'down':'flat'}">${e>0?'▲':e<0?'▼':'■'} ${(e*100).toFixed(0)} % vs ${P} j préc.</span>`}
+   return `<div class="kpi"><div class="l">${l}</div><div class="v">${fmt(c)}</div><div class="d">${d}</div></div>`}).join('')
+   +`<div class="kpi"><div class="l">Abonnés</div><div class="v">${fmt(Object.values(D.abonnes).slice(-1)[0])}</div><div class="d na">relevé ${Object.keys(D.abonnes).slice(-1)[0]}</div></div>`
+   +(()=>{const rs=D.reels.filter(r=>r.temps_moyen_s);const t=rs.slice(-Math.min(rs.length,P==7?7:rs.length));return `<div class="kpi"><div class="l">Temps moyen de visionnage (Reels)</div><div class="v">${(t.reduce((s,r)=>s+r.temps_moyen_s,0)/t.length).toFixed(1).replace('.',',')} s</div><div class="d na">${t.length} derniers Reels</div></div>`})();
+  const ds=cur.map(r=>r.date);
+  line(document.getElementById('chReach'),ds,[{v:cur.map(r=>r.portee_abonnes),c:'#8b8b90'},{v:cur.map(r=>r.portee_non_abonnes),c:'#e1251b'}],{stack:true,h:220});
+  line(document.getElementById('chViews'),ds,[{v:cur.map(r=>r.vues),c:'#e1251b'}]);
+  line(document.getElementById('chFol'),ds,[{v:cur.map(r=>r.nouveaux_abonnes),c:'#ffffff'}]);
+ }
+ document.querySelectorAll('#tabs button').forEach(b=>b.onclick=()=>{document.querySelectorAll('#tabs button').forEach(x=>x.classList.remove('on'));b.classList.add('on');P=+b.dataset.p;draw()});
+ draw();addEventListener('resize',draw);
+ document.getElementById('actions').innerHTML=D.actions.map(a=>`<li>${a}</li>`).join('');
+ // Reels
+ let R=D.reels.slice(),sk='publie',sd=-1;const best=Math.max(...R.map(r=>r.portee));
+ const cols=[['publie','Publié'],['titre','Reel'],['categorie','Sujet'],['portee','Portée'],['vues','Vues'],['temps_moyen_s','Temps moy.'],['sortie_3s','Sortie <3 s'],['enregistrements','Enreg.'],['partages','Partages'],['likes','J’aime']];
+ function tab(){R.sort((a,b)=>(a[sk]>b[sk]?1:-1)*sd);document.getElementById('reels').innerHTML='<tr>'+cols.map(c=>`<th data-k="${c[0]}">${c[1]}${c[0]==sk?(sd>0?' ▲':' ▼'):''}</th>`).join('')+'</tr>'+R.map(r=>`<tr class="${r.portee==best?'best':''}"><td>${r.publie.slice(8,10)}/${r.publie.slice(5,7)} ${r.publie.slice(11,16)}</td><td class="t">${r.titre}</td><td>${r.categorie}</td><td>${fmt(r.portee)}</td><td>${fmt(r.vues)}</td><td>${r.temps_moyen_s==null?'—':r.temps_moyen_s.toFixed(1).replace('.',',')+' s'}</td><td>${pct(r.sortie_3s)}</td><td>${fmt(r.enregistrements)}</td><td>${fmt(r.partages)}</td><td>${fmt(r.likes)}</td></tr>`).join('');
+  document.querySelectorAll('#reels th').forEach(th=>th.onclick=()=>{sd=th.dataset.k==sk?-sd:-1;sk=th.dataset.k;tab()})}
+ tab();
+ const g={};D.reels.forEach(r=>{(g[r.categorie]=g[r.categorie]||[]).push(r.portee)});
+ bars(document.getElementById('cats'),Object.entries(g).map(([k,v])=>[k,v.reduce((a,b)=>a+b,0)/v.length,`${v.length} Reel${v.length>1?'s':''}`]).sort((a,b)=>b[1]-a[1]));
+ const hb={};D.reels.forEach(r=>{const h=+r.publie.slice(11,13),k=h<11?'matin (≤ 10 h)':h<15?'midi (11–14 h)':h<19?'après-midi (15–18 h)':'soir (≥ 19 h)';(hb[k]=hb[k]||[]).push(r.portee)});
+ bars(document.getElementById('hours'),Object.entries(hb).map(([k,v])=>[k,v.reduce((a,b)=>a+b,0)/v.length,`${v.length} Reels`]).sort((a,b)=>b[1]-a[1]));
+ document.getElementById('hours').insertAdjacentHTML('beforeend','<div class="meta">Heure de Paris · portée moyenne par Reel · indicatif (sujets différents).</div>');
+ const S=D.stories;document.getElementById('stories').innerHTML=`<div class="meta" style="margin:0 0 8px">${S.nb} stories du ${S.periode} · ${S.reponses} réponse(s)</div><table><tr><th>Type</th><th>Taux de sortie</th></tr>`+Object.entries(S.sorties_par_type).map(([k,v])=>`<tr><td>${k}</td><td>${v}</td></tr>`).join('')+'</table>';
+ document.getElementById('exps').innerHTML='<table><tr><th>Test</th><th>Statut</th><th>Lecture</th></tr>'+D.experiences.map(e=>`<tr><td class="t"><b>${e.id}</b> ${e.titre}</td><td>${e.statut}</td><td class="t">${e.lecture}</td></tr>`).join('')+'</table>';
+ document.getElementById('foot').textContent='Données réelles uniquement : une statistique absente n’est jamais comptée comme zéro. Les demandes de clients ne sont pas mesurables automatiquement (appels et messages hors données Instagram). Mis à jour automatiquement chaque soir par le bilan.';
+});
+</script></body></html>
