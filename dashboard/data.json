@@ -1,590 +1,628 @@
 {
- "maj": "2026-12-07 19:20 (Europe/Paris)",
- "source": "Windsor.ai, connecteur Instagram, compte @youyou_clean (essai Windsor : 30 jours d'historique maximum)",
- "compte": [
-  {
-   "date": "2026-11-08",
-   "portee": 1376,
-   "portee_abonnes": 92,
-   "portee_non_abonnes": 1277,
-   "vues": 1700,
-   "nouveaux_abonnes": 1,
-   "taps_coordonnees": 0,
-   "partages": 1,
-   "enregistrements": 1
+  "maj": "2026-12-08 21:48 (Europe/Paris)",
+  "source": "Windsor.ai, connecteur Instagram, compte @youyou_clean (essai Windsor : 30 jours d'historique maximum)",
+  "compte": [
+    {
+      "date": "2026-11-08",
+      "portee": 1376,
+      "portee_abonnes": 92,
+      "portee_non_abonnes": 1277,
+      "vues": 1700,
+      "nouveaux_abonnes": 1,
+      "taps_coordonnees": 0,
+      "partages": 1,
+      "enregistrements": 1
+    },
+    {
+      "date": "2026-11-09",
+      "portee": 177,
+      "portee_abonnes": 94,
+      "portee_non_abonnes": 83,
+      "vues": 324,
+      "nouveaux_abonnes": 0,
+      "taps_coordonnees": 0,
+      "partages": 0,
+      "enregistrements": 0
+    },
+    {
+      "date": "2026-11-10",
+      "portee": 114,
+      "portee_abonnes": 14,
+      "portee_non_abonnes": 100,
+      "vues": 464,
+      "nouveaux_abonnes": 0,
+      "taps_coordonnees": 0,
+      "partages": 1,
+      "enregistrements": 0
+    },
+    {
+      "date": "2026-11-11",
+      "portee": 223,
+      "portee_abonnes": 172,
+      "portee_non_abonnes": 51,
+      "vues": 314,
+      "nouveaux_abonnes": 0,
+      "taps_coordonnees": 0,
+      "partages": 0,
+      "enregistrements": 0
+    },
+    {
+      "date": "2026-11-12",
+      "portee": 35,
+      "portee_abonnes": 27,
+      "portee_non_abonnes": 8,
+      "vues": 70,
+      "nouveaux_abonnes": 0,
+      "taps_coordonnees": 0,
+      "partages": 0,
+      "enregistrements": 0
+    },
+    {
+      "date": "2026-11-13",
+      "portee": 232,
+      "portee_abonnes": 164,
+      "portee_non_abonnes": 68,
+      "vues": 603,
+      "nouveaux_abonnes": 0,
+      "taps_coordonnees": 0,
+      "partages": 1,
+      "enregistrements": 0
+    },
+    {
+      "date": "2026-11-14",
+      "portee": 78,
+      "portee_abonnes": 61,
+      "portee_non_abonnes": 17,
+      "vues": 280,
+      "nouveaux_abonnes": 0,
+      "taps_coordonnees": 0,
+      "partages": 0,
+      "enregistrements": 0
+    },
+    {
+      "date": "2026-11-15",
+      "portee": 31,
+      "portee_abonnes": 18,
+      "portee_non_abonnes": 13,
+      "vues": 58,
+      "nouveaux_abonnes": 0,
+      "taps_coordonnees": 0,
+      "partages": 0,
+      "enregistrements": 0
+    },
+    {
+      "date": "2026-11-16",
+      "portee": 98,
+      "portee_abonnes": 89,
+      "portee_non_abonnes": 9,
+      "vues": 309,
+      "nouveaux_abonnes": 0,
+      "taps_coordonnees": 0,
+      "partages": 0,
+      "enregistrements": 0
+    },
+    {
+      "date": "2026-11-17",
+      "portee": 86,
+      "portee_abonnes": 76,
+      "portee_non_abonnes": 10,
+      "vues": 150,
+      "nouveaux_abonnes": 0,
+      "taps_coordonnees": 0,
+      "partages": 0,
+      "enregistrements": 0
+    },
+    {
+      "date": "2026-11-18",
+      "portee": 21,
+      "portee_abonnes": 16,
+      "portee_non_abonnes": 5,
+      "vues": 94,
+      "nouveaux_abonnes": 1,
+      "taps_coordonnees": 0,
+      "partages": 0,
+      "enregistrements": 0
+    },
+    {
+      "date": "2026-11-19",
+      "portee": 100,
+      "portee_abonnes": 92,
+      "portee_non_abonnes": 8,
+      "vues": 172,
+      "nouveaux_abonnes": 0,
+      "taps_coordonnees": 0,
+      "partages": 0,
+      "enregistrements": 0
+    },
+    {
+      "date": "2026-11-20",
+      "portee": 161,
+      "portee_abonnes": 91,
+      "portee_non_abonnes": 71,
+      "vues": 438,
+      "nouveaux_abonnes": 0,
+      "taps_coordonnees": 0,
+      "partages": 2,
+      "enregistrements": 0
+    },
+    {
+      "date": "2026-11-21",
+      "portee": 139,
+      "portee_abonnes": 100,
+      "portee_non_abonnes": 39,
+      "vues": 397,
+      "nouveaux_abonnes": 1,
+      "taps_coordonnees": 0,
+      "partages": 0,
+      "enregistrements": 0
+    },
+    {
+      "date": "2026-11-22",
+      "portee": 150,
+      "portee_abonnes": 136,
+      "portee_non_abonnes": 14,
+      "vues": 425,
+      "nouveaux_abonnes": 0,
+      "taps_coordonnees": 0,
+      "partages": 0,
+      "enregistrements": 0
+    },
+    {
+      "date": "2026-11-23",
+      "portee": 631,
+      "portee_abonnes": 241,
+      "portee_non_abonnes": 389,
+      "vues": 1196,
+      "nouveaux_abonnes": 1,
+      "taps_coordonnees": 0,
+      "partages": 0,
+      "enregistrements": 0
+    },
+    {
+      "date": "2026-11-24",
+      "portee": 403,
+      "portee_abonnes": 185,
+      "portee_non_abonnes": 212,
+      "vues": 2145,
+      "nouveaux_abonnes": 1,
+      "taps_coordonnees": 0,
+      "partages": 0,
+      "enregistrements": 0
+    },
+    {
+      "date": "2026-11-25",
+      "portee": 1000,
+      "portee_abonnes": 216,
+      "portee_non_abonnes": 791,
+      "vues": 2778,
+      "nouveaux_abonnes": 0,
+      "taps_coordonnees": 0,
+      "partages": 9,
+      "enregistrements": 0
+    },
+    {
+      "date": "2026-11-26",
+      "portee": 955,
+      "portee_abonnes": 189,
+      "portee_non_abonnes": 754,
+      "vues": 1686,
+      "nouveaux_abonnes": 3,
+      "taps_coordonnees": 0,
+      "partages": 0,
+      "enregistrements": 13
+    },
+    {
+      "date": "2026-11-27",
+      "portee": 744,
+      "portee_abonnes": 123,
+      "portee_non_abonnes": 624,
+      "vues": 1272,
+      "nouveaux_abonnes": 5,
+      "taps_coordonnees": 0,
+      "partages": 3,
+      "enregistrements": 20
+    },
+    {
+      "date": "2026-11-28",
+      "portee": 840,
+      "portee_abonnes": 121,
+      "portee_non_abonnes": 714,
+      "vues": 1274,
+      "nouveaux_abonnes": 4,
+      "taps_coordonnees": 0,
+      "partages": 0,
+      "enregistrements": 12
+    },
+    {
+      "date": "2026-11-29",
+      "portee": 639,
+      "portee_abonnes": 122,
+      "portee_non_abonnes": 506,
+      "vues": 987,
+      "nouveaux_abonnes": 4,
+      "taps_coordonnees": 0,
+      "partages": 1,
+      "enregistrements": 16
+    },
+    {
+      "date": "2026-11-30",
+      "portee": 1041,
+      "portee_abonnes": 224,
+      "portee_non_abonnes": 829,
+      "vues": 1643,
+      "nouveaux_abonnes": 2,
+      "taps_coordonnees": 0,
+      "partages": 2,
+      "enregistrements": 14
+    },
+    {
+      "date": "2026-12-01",
+      "portee": 975,
+      "portee_abonnes": 135,
+      "portee_non_abonnes": 835,
+      "vues": 1432,
+      "nouveaux_abonnes": 6,
+      "taps_coordonnees": 0,
+      "partages": 1,
+      "enregistrements": 17
+    },
+    {
+      "date": "2026-12-02",
+      "portee": 958,
+      "portee_abonnes": 146,
+      "portee_non_abonnes": 814,
+      "vues": 1608,
+      "nouveaux_abonnes": 0,
+      "taps_coordonnees": 0,
+      "partages": 3,
+      "enregistrements": 13
+    },
+    {
+      "date": "2026-12-03",
+      "portee": 412,
+      "portee_abonnes": 122,
+      "portee_non_abonnes": 292,
+      "vues": 836,
+      "nouveaux_abonnes": 0,
+      "taps_coordonnees": 0,
+      "partages": 16,
+      "enregistrements": 7
+    },
+    {
+      "date": "2026-12-04",
+      "portee": 852,
+      "portee_abonnes": 111,
+      "portee_non_abonnes": 731,
+      "vues": 1449,
+      "nouveaux_abonnes": 0,
+      "taps_coordonnees": 0,
+      "partages": 3,
+      "enregistrements": 3
+    },
+    {
+      "date": "2026-12-05",
+      "portee": 1575,
+      "portee_abonnes": 139,
+      "portee_non_abonnes": 1414,
+      "vues": 3918,
+      "nouveaux_abonnes": 3,
+      "taps_coordonnees": 0,
+      "partages": 1,
+      "enregistrements": 4
+    },
+    {
+      "date": "2026-12-06",
+      "portee": 3630,
+      "portee_abonnes": 151,
+      "portee_non_abonnes": 3543,
+      "vues": 6167,
+      "nouveaux_abonnes": 4,
+      "taps_coordonnees": 0,
+      "partages": 3,
+      "enregistrements": 19
+    },
+    {
+      "date": "2026-12-07",
+      "portee": 1688,
+      "portee_abonnes": 140,
+      "portee_non_abonnes": 1543,
+      "vues": 3777,
+      "nouveaux_abonnes": 1,
+      "taps_coordonnees": 0,
+      "partages": 5,
+      "enregistrements": 7
+    },
+    {
+      "date": "2026-12-08",
+      "portee": 1608,
+      "portee_abonnes": 93,
+      "portee_non_abonnes": 1522,
+      "vues": 2492,
+      "nouveaux_abonnes": null,
+      "taps_coordonnees": 0,
+      "partages": 0,
+      "enregistrements": 8
+    }
+  ],
+  "reels": [
+    {
+      "publie": "2026-11-25T17:07",
+      "titre": "Présentation service (ancien gabarit)",
+      "categorie": "service",
+      "portee": 800,
+      "vues": 1364,
+      "partages": 6,
+      "enregistrements": 4,
+      "likes": 12,
+      "temps_moyen_s": 4.8,
+      "sortie_3s": 0.804
+    },
+    {
+      "publie": "2026-11-30T19:46",
+      "titre": "Présentation service v2",
+      "categorie": "service",
+      "portee": 414,
+      "vues": 666,
+      "partages": 14,
+      "enregistrements": 1,
+      "likes": 9,
+      "temps_moyen_s": 4.2,
+      "sortie_3s": 0.796
+    },
+    {
+      "publie": "2026-12-03T18:35",
+      "titre": "0 · 3 pièges du vendeur",
+      "categorie": "prévention",
+      "portee": 247,
+      "vues": 407,
+      "partages": 3,
+      "enregistrements": 1,
+      "likes": 10,
+      "temps_moyen_s": 4.3,
+      "sortie_3s": 0.79
+    },
+    {
+      "publie": "2026-12-04T15:31",
+      "titre": "08 · Carrosserie : ancien choc",
+      "categorie": "vérifier soi-même",
+      "portee": 261,
+      "vues": 371,
+      "partages": 0,
+      "enregistrements": 0,
+      "likes": 12,
+      "temps_moyen_s": 5.3,
+      "sortie_3s": 0.68
+    },
+    {
+      "publie": "2026-12-04T15:36",
+      "titre": "09 · Pneus : code DOT",
+      "categorie": "règle chiffrée",
+      "portee": 209,
+      "vues": 288,
+      "partages": 0,
+      "enregistrements": 1,
+      "likes": 8,
+      "temps_moyen_s": 3.0,
+      "sortie_3s": 0.808
+    },
+    {
+      "publie": "2026-12-04T16:33",
+      "titre": "10 · Voyant éteint ≠ OK",
+      "categorie": "idée reçue",
+      "portee": 293,
+      "vues": 370,
+      "partages": 0,
+      "enregistrements": 0,
+      "likes": 7,
+      "temps_moyen_s": 4.5,
+      "sortie_3s": 0.66
+    },
+    {
+      "publie": "2026-12-04T20:35",
+      "titre": "11 · « Jamais eu de souci »",
+      "categorie": "mise en situation",
+      "portee": 303,
+      "vues": 438,
+      "partages": 0,
+      "enregistrements": 0,
+      "likes": 9,
+      "temps_moyen_s": 5.9,
+      "sortie_3s": 0.614
+    },
+    {
+      "publie": "2026-12-05T08:34",
+      "titre": "12 · Inspection 70 € Rouen",
+      "categorie": "service",
+      "portee": 221,
+      "vues": 324,
+      "partages": 0,
+      "enregistrements": 2,
+      "likes": 9,
+      "temps_moyen_s": 3.4,
+      "sortie_3s": 0.786
+    },
+    {
+      "publie": "2026-12-05T16:44",
+      "titre": "13 · Fumée à l'échappement",
+      "categorie": "vérifier soi-même",
+      "portee": 1119,
+      "vues": 1258,
+      "partages": 0,
+      "enregistrements": 3,
+      "likes": 42,
+      "temps_moyen_s": 8.9,
+      "sortie_3s": 0.491
+    },
+    {
+      "publie": "2026-12-05T20:34",
+      "titre": "14 · Rouille dessous",
+      "categorie": "vérifier soi-même",
+      "portee": 152,
+      "vues": 197,
+      "partages": 0,
+      "enregistrements": 0,
+      "likes": 6,
+      "temps_moyen_s": 4.7,
+      "sortie_3s": 0.697
+    },
+    {
+      "publie": "2026-12-06T08:34",
+      "titre": "15 · Embrayage qui patine",
+      "categorie": "vérifier soi-même",
+      "portee": 881,
+      "vues": 1040,
+      "partages": 1,
+      "enregistrements": 2,
+      "likes": 22,
+      "temps_moyen_s": 7.4,
+      "sortie_3s": 0.464
+    },
+    {
+      "publie": "2026-12-06T12:42",
+      "titre": "16 · Disques de frein",
+      "categorie": "vérifier soi-même",
+      "portee": 1152,
+      "vues": 1287,
+      "partages": 0,
+      "enregistrements": 4,
+      "likes": 41,
+      "temps_moyen_s": 10.9,
+      "sortie_3s": 0.434
+    },
+    {
+      "publie": "2026-12-06T16:47",
+      "titre": "17 · Amortisseurs : rebond",
+      "categorie": "vérifier soi-même",
+      "portee": 1150,
+      "vues": 1301,
+      "partages": 1,
+      "enregistrements": 9,
+      "likes": 31,
+      "temps_moyen_s": 10.8,
+      "sortie_3s": 0.432
+    },
+    {
+      "publie": "2026-12-06T20:45",
+      "titre": "18 · Taches sous la voiture",
+      "categorie": "vérifier soi-même",
+      "portee": 323,
+      "vues": 371,
+      "partages": 0,
+      "enregistrements": 0,
+      "likes": 8,
+      "temps_moyen_s": 7.6,
+      "sortie_3s": 0.508
+    },
+    {
+      "publie": "2026-12-07T08:50",
+      "titre": "19 · Huile sous le bouchon",
+      "categorie": "vérifier soi-même",
+      "portee": 200,
+      "vues": 251,
+      "partages": 0,
+      "enregistrements": 1,
+      "likes": 6,
+      "temps_moyen_s": 6.9,
+      "sortie_3s": 0.544
+    },
+    {
+      "publie": "2026-12-07T13:00",
+      "titre": "20 · Pneus usure inégale",
+      "categorie": "vérifier soi-même",
+      "portee": 1083,
+      "vues": 1226,
+      "partages": 4,
+      "enregistrements": 3,
+      "likes": 20,
+      "temps_moyen_s": 8.8,
+      "sortie_3s": 0.442
+    },
+    {
+      "publie": "2026-12-07T16:49",
+      "titre": "21 · Voyants au contact",
+      "categorie": "vérifier soi-même",
+      "portee": 465,
+      "vues": 533,
+      "partages": 1,
+      "enregistrements": 3,
+      "likes": 17,
+      "temps_moyen_s": 9.7,
+      "sortie_3s": 0.541
+    },
+    {
+      "publie": "2026-12-08T11:07",
+      "titre": "22 · Volant : jeu et vibrations",
+      "categorie": "vérifier soi-même",
+      "portee": 1080,
+      "vues": 1161,
+      "partages": 0,
+      "enregistrements": 6,
+      "likes": 32,
+      "temps_moyen_s": 11.1,
+      "sortie_3s": 0.401
+    },
+    {
+      "publie": "2026-12-08T18:06",
+      "titre": "23 · Pédale de frein (test)",
+      "categorie": "vérifier soi-même",
+      "portee": 331,
+      "vues": 382,
+      "partages": 0,
+      "enregistrements": 1,
+      "likes": 5,
+      "temps_moyen_s": 9.7,
+      "sortie_3s": 0.427
+    }
+  ],
+  "abonnes": {
+    "2026-12-05": 5869,
+    "2026-12-06": 5874,
+    "2026-12-07": 5862,
+    "2026-12-08": 5875
   },
-  {
-   "date": "2026-11-09",
-   "portee": 177,
-   "portee_abonnes": 94,
-   "portee_non_abonnes": 83,
-   "vues": 324,
-   "nouveaux_abonnes": 0,
-   "taps_coordonnees": 0,
-   "partages": 0,
-   "enregistrements": 0
+  "stories": {
+    "periode": "08/12 (1 story par créneau, E12)",
+    "nb": 8,
+    "reponses": 0,
+    "sorties_par_type": {
+      "conseil rapide": "10–22 % (S30 10 %, S32 22 %)",
+      "question au vendeur": "14–26 % (S35 14 %, S38 26 %)",
+      "service": "19 % (S34) ; S40 trop récente",
+      "republication du Reel": "12–18 % (22 : 12 %, 23 : 18 %)"
+    },
+    "note": "Taux de sortie non comparables aux rafales du 07/12 (2–10 %) : une story isolée est toujours la dernière vue, donc la sortie y est naturelle. Comparer les vues à âge égal."
   },
-  {
-   "date": "2026-11-10",
-   "portee": 114,
-   "portee_abonnes": 14,
-   "portee_non_abonnes": 100,
-   "vues": 464,
-   "nouveaux_abonnes": 0,
-   "taps_coordonnees": 0,
-   "partages": 1,
-   "enregistrements": 0
-  },
-  {
-   "date": "2026-11-11",
-   "portee": 223,
-   "portee_abonnes": 172,
-   "portee_non_abonnes": 51,
-   "vues": 314,
-   "nouveaux_abonnes": 0,
-   "taps_coordonnees": 0,
-   "partages": 0,
-   "enregistrements": 0
-  },
-  {
-   "date": "2026-11-12",
-   "portee": 35,
-   "portee_abonnes": 27,
-   "portee_non_abonnes": 8,
-   "vues": 70,
-   "nouveaux_abonnes": 0,
-   "taps_coordonnees": 0,
-   "partages": 0,
-   "enregistrements": 0
-  },
-  {
-   "date": "2026-11-13",
-   "portee": 232,
-   "portee_abonnes": 164,
-   "portee_non_abonnes": 68,
-   "vues": 603,
-   "nouveaux_abonnes": 0,
-   "taps_coordonnees": 0,
-   "partages": 1,
-   "enregistrements": 0
-  },
-  {
-   "date": "2026-11-14",
-   "portee": 78,
-   "portee_abonnes": 61,
-   "portee_non_abonnes": 17,
-   "vues": 280,
-   "nouveaux_abonnes": 0,
-   "taps_coordonnees": 0,
-   "partages": 0,
-   "enregistrements": 0
-  },
-  {
-   "date": "2026-11-15",
-   "portee": 31,
-   "portee_abonnes": 18,
-   "portee_non_abonnes": 13,
-   "vues": 58,
-   "nouveaux_abonnes": 0,
-   "taps_coordonnees": 0,
-   "partages": 0,
-   "enregistrements": 0
-  },
-  {
-   "date": "2026-11-16",
-   "portee": 98,
-   "portee_abonnes": 89,
-   "portee_non_abonnes": 9,
-   "vues": 309,
-   "nouveaux_abonnes": 0,
-   "taps_coordonnees": 0,
-   "partages": 0,
-   "enregistrements": 0
-  },
-  {
-   "date": "2026-11-17",
-   "portee": 86,
-   "portee_abonnes": 76,
-   "portee_non_abonnes": 10,
-   "vues": 150,
-   "nouveaux_abonnes": 0,
-   "taps_coordonnees": 0,
-   "partages": 0,
-   "enregistrements": 0
-  },
-  {
-   "date": "2026-11-18",
-   "portee": 21,
-   "portee_abonnes": 16,
-   "portee_non_abonnes": 5,
-   "vues": 94,
-   "nouveaux_abonnes": 1,
-   "taps_coordonnees": 0,
-   "partages": 0,
-   "enregistrements": 0
-  },
-  {
-   "date": "2026-11-19",
-   "portee": 100,
-   "portee_abonnes": 92,
-   "portee_non_abonnes": 8,
-   "vues": 172,
-   "nouveaux_abonnes": 0,
-   "taps_coordonnees": 0,
-   "partages": 0,
-   "enregistrements": 0
-  },
-  {
-   "date": "2026-11-20",
-   "portee": 161,
-   "portee_abonnes": 91,
-   "portee_non_abonnes": 71,
-   "vues": 438,
-   "nouveaux_abonnes": 0,
-   "taps_coordonnees": 0,
-   "partages": 2,
-   "enregistrements": 0
-  },
-  {
-   "date": "2026-11-21",
-   "portee": 139,
-   "portee_abonnes": 100,
-   "portee_non_abonnes": 39,
-   "vues": 397,
-   "nouveaux_abonnes": 1,
-   "taps_coordonnees": 0,
-   "partages": 0,
-   "enregistrements": 0
-  },
-  {
-   "date": "2026-11-22",
-   "portee": 150,
-   "portee_abonnes": 136,
-   "portee_non_abonnes": 14,
-   "vues": 425,
-   "nouveaux_abonnes": 0,
-   "taps_coordonnees": 0,
-   "partages": 0,
-   "enregistrements": 0
-  },
-  {
-   "date": "2026-11-23",
-   "portee": 631,
-   "portee_abonnes": 241,
-   "portee_non_abonnes": 389,
-   "vues": 1196,
-   "nouveaux_abonnes": 1,
-   "taps_coordonnees": 0,
-   "partages": 0,
-   "enregistrements": 0
-  },
-  {
-   "date": "2026-11-24",
-   "portee": 403,
-   "portee_abonnes": 185,
-   "portee_non_abonnes": 212,
-   "vues": 2145,
-   "nouveaux_abonnes": 1,
-   "taps_coordonnees": 0,
-   "partages": 0,
-   "enregistrements": 0
-  },
-  {
-   "date": "2026-11-25",
-   "portee": 1000,
-   "portee_abonnes": 216,
-   "portee_non_abonnes": 791,
-   "vues": 2778,
-   "nouveaux_abonnes": 0,
-   "taps_coordonnees": 0,
-   "partages": 9,
-   "enregistrements": 0
-  },
-  {
-   "date": "2026-11-26",
-   "portee": 955,
-   "portee_abonnes": 189,
-   "portee_non_abonnes": 754,
-   "vues": 1686,
-   "nouveaux_abonnes": 3,
-   "taps_coordonnees": 0,
-   "partages": 0,
-   "enregistrements": 13
-  },
-  {
-   "date": "2026-11-27",
-   "portee": 744,
-   "portee_abonnes": 123,
-   "portee_non_abonnes": 624,
-   "vues": 1272,
-   "nouveaux_abonnes": 5,
-   "taps_coordonnees": 0,
-   "partages": 3,
-   "enregistrements": 20
-  },
-  {
-   "date": "2026-11-28",
-   "portee": 840,
-   "portee_abonnes": 121,
-   "portee_non_abonnes": 714,
-   "vues": 1274,
-   "nouveaux_abonnes": 4,
-   "taps_coordonnees": 0,
-   "partages": 0,
-   "enregistrements": 12
-  },
-  {
-   "date": "2026-11-29",
-   "portee": 639,
-   "portee_abonnes": 122,
-   "portee_non_abonnes": 506,
-   "vues": 987,
-   "nouveaux_abonnes": 4,
-   "taps_coordonnees": 0,
-   "partages": 1,
-   "enregistrements": 16
-  },
-  {
-   "date": "2026-11-30",
-   "portee": 1041,
-   "portee_abonnes": 224,
-   "portee_non_abonnes": 829,
-   "vues": 1643,
-   "nouveaux_abonnes": 2,
-   "taps_coordonnees": 0,
-   "partages": 2,
-   "enregistrements": 14
-  },
-  {
-   "date": "2026-12-01",
-   "portee": 975,
-   "portee_abonnes": 135,
-   "portee_non_abonnes": 835,
-   "vues": 1432,
-   "nouveaux_abonnes": 6,
-   "taps_coordonnees": 0,
-   "partages": 1,
-   "enregistrements": 17
-  },
-  {
-   "date": "2026-12-02",
-   "portee": 958,
-   "portee_abonnes": 146,
-   "portee_non_abonnes": 814,
-   "vues": 1608,
-   "nouveaux_abonnes": 0,
-   "taps_coordonnees": 0,
-   "partages": 3,
-   "enregistrements": 13
-  },
-  {
-   "date": "2026-12-03",
-   "portee": 412,
-   "portee_abonnes": 122,
-   "portee_non_abonnes": 292,
-   "vues": 836,
-   "nouveaux_abonnes": 0,
-   "taps_coordonnees": 0,
-   "partages": 16,
-   "enregistrements": 7
-  },
-  {
-   "date": "2026-12-04",
-   "portee": 852,
-   "portee_abonnes": 111,
-   "portee_non_abonnes": 731,
-   "vues": 1449,
-   "nouveaux_abonnes": 0,
-   "taps_coordonnees": 0,
-   "partages": 3,
-   "enregistrements": 3
-  },
-  {
-   "date": "2026-12-05",
-   "portee": 1575,
-   "portee_abonnes": 139,
-   "portee_non_abonnes": 1414,
-   "vues": 3918,
-   "nouveaux_abonnes": 3,
-   "taps_coordonnees": 0,
-   "partages": 1,
-   "enregistrements": 4
-  },
-  {
-   "date": "2026-12-06",
-   "portee": 3630,
-   "portee_abonnes": 151,
-   "portee_non_abonnes": 3543,
-   "vues": 6167,
-   "nouveaux_abonnes": 4,
-   "taps_coordonnees": 0,
-   "partages": 3,
-   "enregistrements": 19
-  },
-  {
-   "date": "2026-12-07",
-   "portee": 1143,
-   "portee_abonnes": 114,
-   "portee_non_abonnes": 1031,
-   "vues": 2383,
-   "nouveaux_abonnes": 0,
-   "taps_coordonnees": 0,
-   "partages": 1,
-   "enregistrements": 4
-  }
- ],
- "reels": [
-  {
-   "publie": "2026-11-25T16:07",
-   "titre": "Présentation service (ancien gabarit)",
-   "categorie": "service",
-   "portee": 800,
-   "vues": 1363,
-   "partages": 6,
-   "enregistrements": 4,
-   "likes": 12,
-   "temps_moyen_s": 4.8,
-   "sortie_3s": 0.804
-  },
-  {
-   "publie": "2026-11-30T19:46",
-   "titre": "Présentation service v2",
-   "categorie": "service",
-   "portee": 414,
-   "vues": 665,
-   "partages": 14,
-   "enregistrements": 1,
-   "likes": 9,
-   "temps_moyen_s": 4.2,
-   "sortie_3s": 0.797
-  },
-  {
-   "publie": "2026-12-03T18:35",
-   "titre": "0 · 3 pièges du vendeur",
-   "categorie": "prévention",
-   "portee": 247,
-   "vues": 405,
-   "partages": 3,
-   "enregistrements": 1,
-   "likes": 10,
-   "temps_moyen_s": 4.3,
-   "sortie_3s": 0.793
-  },
-  {
-   "publie": "2026-12-04T15:31",
-   "titre": "08 · Carrosserie : ancien choc",
-   "categorie": "vérifier soi-même",
-   "portee": 259,
-   "vues": 369,
-   "partages": 0,
-   "enregistrements": 0,
-   "likes": 12,
-   "temps_moyen_s": 5.3,
-   "sortie_3s": 0.678
-  },
-  {
-   "publie": "2026-12-04T15:36",
-   "titre": "09 · Pneus : code DOT",
-   "categorie": "règle chiffrée",
-   "portee": 206,
-   "vues": 284,
-   "partages": 0,
-   "enregistrements": 1,
-   "likes": 8,
-   "temps_moyen_s": 3.0,
-   "sortie_3s": 0.804
-  },
-  {
-   "publie": "2026-12-04T16:33",
-   "titre": "10 · Voyant éteint ≠ OK",
-   "categorie": "idée reçue",
-   "portee": 292,
-   "vues": 367,
-   "partages": 0,
-   "enregistrements": 0,
-   "likes": 7,
-   "temps_moyen_s": 4.5,
-   "sortie_3s": 0.66
-  },
-  {
-   "publie": "2026-12-04T20:35",
-   "titre": "11 · « Jamais eu de souci »",
-   "categorie": "mise en situation",
-   "portee": 296,
-   "vues": 429,
-   "partages": 0,
-   "enregistrements": 0,
-   "likes": 9,
-   "temps_moyen_s": 6.0,
-   "sortie_3s": 0.607
-  },
-  {
-   "publie": "2026-12-05T08:34",
-   "titre": "12 · Inspection 70 € Rouen",
-   "categorie": "service",
-   "portee": 220,
-   "vues": 323,
-   "partages": 0,
-   "enregistrements": 2,
-   "likes": 9,
-   "temps_moyen_s": 3.4,
-   "sortie_3s": 0.789
-  },
-  {
-   "publie": "2026-12-05T16:44",
-   "titre": "13 · Fumée à l'échappement",
-   "categorie": "vérifier soi-même",
-   "portee": 1119,
-   "vues": 1253,
-   "partages": 0,
-   "enregistrements": 3,
-   "likes": 42,
-   "temps_moyen_s": 8.9,
-   "sortie_3s": 0.491
-  },
-  {
-   "publie": "2026-12-05T20:34",
-   "titre": "14 · Rouille dessous",
-   "categorie": "vérifier soi-même",
-   "portee": 148,
-   "vues": 191,
-   "partages": 0,
-   "enregistrements": 0,
-   "likes": 6,
-   "temps_moyen_s": 4.7,
-   "sortie_3s": 0.702
-  },
-  {
-   "publie": "2026-12-06T08:34",
-   "titre": "15 · Embrayage qui patine",
-   "categorie": "vérifier soi-même",
-   "portee": 872,
-   "vues": 1015,
-   "partages": 1,
-   "enregistrements": 2,
-   "likes": 22,
-   "temps_moyen_s": 7.5,
-   "sortie_3s": 0.459
-  },
-  {
-   "publie": "2026-12-06T12:42",
-   "titre": "16 · Disques de frein",
-   "categorie": "vérifier soi-même",
-   "portee": 1137,
-   "vues": 1263,
-   "partages": 0,
-   "enregistrements": 4,
-   "likes": 40,
-   "temps_moyen_s": 11.0,
-   "sortie_3s": 0.429
-  },
-  {
-   "publie": "2026-12-06T16:47",
-   "titre": "17 · Amortisseurs : rebond",
-   "categorie": "vérifier soi-même",
-   "portee": 1133,
-   "vues": 1284,
-   "partages": 1,
-   "enregistrements": 9,
-   "likes": 31,
-   "temps_moyen_s": 10.9,
-   "sortie_3s": 0.425
-  },
-  {
-   "publie": "2026-12-06T20:45",
-   "titre": "18 · Taches sous la voiture",
-   "categorie": "vérifier soi-même",
-   "portee": 301,
-   "vues": 324,
-   "partages": 0,
-   "enregistrements": 0,
-   "likes": 8,
-   "temps_moyen_s": 7.8,
-   "sortie_3s": 0.485
-  },
-  {
-   "publie": "2026-12-07T08:50",
-   "titre": "19 · Huile sous le bouchon",
-   "categorie": "vérifier soi-même",
-   "portee": 152,
-   "vues": 171,
-   "partages": 0,
-   "enregistrements": 1,
-   "likes": 5,
-   "temps_moyen_s": 7.1,
-   "sortie_3s": 0.481
-  },
-  {
-   "publie": "2026-12-07T13:00",
-   "titre": "20 · Pneus usure inégale",
-   "categorie": "vérifier soi-même",
-   "portee": 693,
-   "vues": 789,
-   "partages": 0,
-   "enregistrements": 1,
-   "likes": 15,
-   "temps_moyen_s": 9.1,
-   "sortie_3s": 0.407
-  },
-  {
-   "publie": "2026-12-07T16:49",
-   "titre": "21 · Voyants au contact",
-   "categorie": "vérifier soi-même",
-   "portee": 120,
-   "vues": 144,
-   "partages": 1,
-   "enregistrements": 1,
-   "likes": 5,
-   "temps_moyen_s": 9.8,
-   "sortie_3s": 0.444
-  }
- ],
- "abonnes": {
-  "2026-12-05": 5869,
-  "2026-12-06": 5874
- },
- "stories": {
-  "periode": "03/12 → 06/12",
-  "nb": 36,
-  "reponses": 1,
-  "sorties_par_type": {
-   "question au vendeur": "4–5 %",
-   "à vérifier toi-même": "8–10 %",
-   "idée reçue": "10 %",
-   "objection": "10–22 %",
-   "republication du Reel": "8–14 %"
-  }
- },
- "experiences": [
-  {
-   "id": "E11",
-   "titre": "Style graphique nuit / atelier / rouge",
-   "statut": "en cours",
-   "lecture": "1–2 Reels par style : pas de conclusion"
-  },
-  {
-   "id": "E12",
-   "titre": "Volume : 2 Reels/jour (au lieu de 4) + 6 stories typées",
-   "statut": "lancé le 08/12",
-   "lecture": "comparer portée du compte et portée par Reel sur 7 jours"
-  },
-  {
-   "id": "E13",
-   "titre": "1re ligne « voiture d'occasion » + « Rouen » (référencement)",
-   "statut": "lancé le 08/12",
-   "lecture": "19–21 ne l'avaient pas"
-  },
-  {
-   "id": "E10",
-   "titre": "Reel de 20 s",
-   "statut": "clos",
-   "lecture": "pas de gain sur la sortie < 3 s"
-  }
- ],
- "actions": [
-  "Facebook : publication automatique arrêtée sur la Page « YouYouclean ». Le profil « YouYou Gt » ne peut pas être publié automatiquement : vidéo + texte prêts chaque jour, à poster à la main.",
-  "Windsor.ai est en période d'essai (historique limité à 30 jours). Vérifier ce que l'offre gratuite permettra après l'essai ; sinon, prévoir l'API Meta (gratuite) pour publier et lire les stats.",
-  "0 tap sur les coordonnées en 30 jours : bio + bouton « Appeler » à revoir (action de Jurgen dans l'app).",
-  "Toujours aucun Reel au-dessus de 1 % de partages : tester un appel au partage plus ciblé."
- ]
+  "experiences": [
+    {
+      "id": "E11",
+      "titre": "Style graphique nuit / atelier / rouge",
+      "statut": "en cours",
+      "lecture": "A nuit : 16 = 1 152, 19 = 200, 22 = 1 080 (11 h) · B atelier : 17 = 1 150, 20 = 1 083, 23 = 331 (4 h) · C rouge : 18 = 323, 21 = 465 ; 24 (C) le 09/12. C n'a jamais eu de sujet « roues/freins » : style et sujet confondus, pas de conclusion"
+    },
+    {
+      "id": "E12",
+      "titre": "Volume : 2 Reels/jour + 6 stories typées",
+      "statut": "jour 1 (08/12)",
+      "lecture": "Portée 08/12 (partielle) 1 608 vs 1 441/jour en moyenne du 01 au 07/12 ; lecture le 13/12"
+    },
+    {
+      "id": "E13",
+      "titre": "1re ligne « voiture d'occasion » + « Rouen »",
+      "statut": "jour 1 (08/12)",
+      "lecture": "22 et 23 l'ont ; 22 = meilleur départ à ce jour mais sujet « direction » favorable : pas de conclusion"
+    },
+    {
+      "id": "E10",
+      "titre": "Reel de 20 s",
+      "statut": "clos",
+      "lecture": "pas de gain sur la sortie < 3 s"
+    }
+  ],
+  "actions": [
+    "Publier à la main les Reels 22 (volant) et 23 (pédale de frein) sur le profil Facebook « YouYou Gt » (jamais la Page « YouYouclean »).",
+    "Reels d'essai 16, 17, 13 et 15 à 3–4 fois la médiane (323) à 53–77 h : vérifier dans l'app qu'ils sont visibles des abonnés, sinon les partager.",
+    "Sujets « roues, freins, direction, suspension, pneus » : 6 Reels sur 6 au-dessus de 850 de portée. Continuer dans cette famille.",
+    "0 partage aujourd'hui (22 et 23) et 0 tap sur les coordonnées en 30 jours : bio + bouton « Appeler » + épingler le 22 ou le 17 (action dans l'app).",
+    "Windsor.ai en essai (30 jours d'historique, cache sans actualisation à la demande) : décider de la suite avant la fin de l'essai."
+  ]
 }
