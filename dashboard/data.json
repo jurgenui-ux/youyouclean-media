@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-20 21:55 (Europe/Paris)",
+ "maj": "2026-12-21 21:55 (Europe/Paris)",
  "source": "Windsor.ai, connecteur Instagram, compte @youyou_clean (essai Windsor : 30 jours d'historique maximum)",
  "compte": [
   {
@@ -345,10 +345,21 @@
   },
   {
    "date": "2026-12-20",
-   "portee": 96,
-   "portee_abonnes": 84,
-   "portee_non_abonnes": 1,
-   "vues": 330,
+   "portee": 116,
+   "portee_abonnes": 112,
+   "portee_non_abonnes": 4,
+   "vues": 485,
+   "nouveaux_abonnes": 1,
+   "taps_coordonnees": 0,
+   "partages": 0,
+   "enregistrements": 0
+  },
+  {
+   "date": "2026-12-21",
+   "portee": 1203,
+   "portee_abonnes": 90,
+   "portee_non_abonnes": 1114,
+   "vues": 1735,
    "nouveaux_abonnes": null,
    "taps_coordonnees": 0,
    "partages": 0,
@@ -577,7 +588,7 @@
    "titre": "23 · Pédale de frein (test)",
    "categorie": "vérifier soi-même",
    "portee": 1105,
-   "vues": 1220,
+   "vues": 1222,
    "partages": 2,
    "enregistrements": 1,
    "likes": 17,
@@ -600,49 +611,49 @@
    "publie": "2026-12-09T18:06",
    "titre": "25 · Roulement de roue",
    "categorie": "vérifier soi-même",
-   "portee": 287,
-   "vues": 340,
+   "portee": 289,
+   "vues": 342,
    "partages": 1,
    "enregistrements": 1,
    "likes": 13,
-   "temps_moyen_s": 6.8,
-   "sortie_3s": 0.567
+   "temps_moyen_s": 6.7,
+   "sortie_3s": 0.57
   },
   {
    "publie": "2026-12-10T11:05",
    "titre": "26 · Dos-d'âne : claquements",
    "categorie": "vérifier soi-même",
-   "portee": 368,
-   "vues": 435,
+   "portee": 371,
+   "vues": 442,
    "partages": 1,
    "enregistrements": 2,
    "likes": 9,
-   "temps_moyen_s": 7.9,
-   "sortie_3s": 0.509
+   "temps_moyen_s": 7.8,
+   "sortie_3s": 0.513
   },
   {
    "publie": "2026-12-10T15:06",
    "titre": "27 · Bruits de frein",
    "categorie": "vérifier soi-même",
-   "portee": 503,
-   "vues": 569,
+   "portee": 504,
+   "vues": 570,
    "partages": 0,
    "enregistrements": 4,
    "likes": 10,
    "temps_moyen_s": 10.2,
-   "sortie_3s": 0.533
+   "sortie_3s": 0.534
   },
   {
    "publie": "2026-12-10T18:05",
    "titre": "28 · Jante voilée",
    "categorie": "vérifier soi-même",
    "portee": 515,
-   "vues": 581,
+   "vues": 582,
    "partages": 0,
    "enregistrements": 0,
    "likes": 10,
    "temps_moyen_s": 8.3,
-   "sortie_3s": 0.585
+   "sortie_3s": 0.586
   },
   {
    "publie": "2026-12-11T08:05",
@@ -672,13 +683,13 @@
    "publie": "2026-12-11T15:04",
    "titre": "31 · Soufflet de cardan",
    "categorie": "vérifier soi-même",
-   "portee": 242,
-   "vues": 283,
+   "portee": 247,
+   "vues": 288,
    "partages": 0,
    "enregistrements": 0,
    "likes": 7,
    "temps_moyen_s": 5.8,
-   "sortie_3s": 0.484
+   "sortie_3s": 0.482
   },
   {
    "publie": "2026-12-11T18:07",
@@ -721,36 +732,36 @@
    "titre": "34 · LABO quiz pneus",
    "categorie": "LABO",
    "portee": 497,
-   "vues": 572,
+   "vues": 573,
    "partages": 1,
    "enregistrements": 0,
    "likes": 6,
-   "temps_moyen_s": 29.5,
-   "sortie_3s": 0.48
+   "temps_moyen_s": 29.4,
+   "sortie_3s": 0.481
   },
   {
    "publie": "2026-12-12T11:14",
    "titre": "E01 · Mini-série 3D",
    "categorie": "LABO",
-   "portee": 197,
-   "vues": 244,
+   "portee": 199,
+   "vues": 247,
    "partages": 0,
    "enregistrements": 1,
    "likes": 6,
    "temps_moyen_s": 6.7,
-   "sortie_3s": 0.578
+   "sortie_3s": 0.574
   },
   {
    "publie": "2026-12-12T15:05",
    "titre": "36 · Flexible de frein",
    "categorie": "vérifier soi-même",
-   "portee": 231,
-   "vues": 281,
+   "portee": 232,
+   "vues": 282,
    "partages": 0,
    "enregistrements": 0,
    "likes": 5,
    "temps_moyen_s": 5.7,
-   "sortie_3s": 0.552
+   "sortie_3s": 0.554
   },
   {
    "publie": "2026-12-12T18:07",
@@ -817,11 +828,11 @@
    "titre": "43 · Pneu monte a l envers",
    "categorie": "vérifier soi-même",
    "portee": 1074,
-   "vues": 1167,
+   "vues": 1168,
    "partages": 0,
    "enregistrements": 0,
    "likes": 16,
-   "temps_moyen_s": 5.5,
+   "temps_moyen_s": 5.4,
    "sortie_3s": 0.634
   },
   {
@@ -840,37 +851,37 @@
    "publie": "2026-12-14T11:06",
    "titre": "45 · Impact pare brise",
    "categorie": "vérifier soi-même",
-   "portee": 136,
-   "vues": 170,
+   "portee": 137,
+   "vues": 171,
    "partages": 0,
    "enregistrements": 0,
    "likes": 2,
    "temps_moyen_s": 3.2,
-   "sortie_3s": 0.723
+   "sortie_3s": 0.725
   },
   {
    "publie": "2026-12-14T15:05",
    "titre": "42 · Annonce annotee",
    "categorie": "LABO",
-   "portee": 105,
-   "vues": 144,
+   "portee": 106,
+   "vues": 149,
    "partages": 0,
    "enregistrements": 0,
    "likes": 1,
    "temps_moyen_s": 3.1,
-   "sortie_3s": 0.844
+   "sortie_3s": 0.845
   },
   {
    "publie": "2026-12-14T18:05",
    "titre": "47 · Ceinture effilochee",
    "categorie": "vérifier soi-même",
-   "portee": 152,
-   "vues": 179,
+   "portee": 154,
+   "vues": 181,
    "partages": 0,
    "enregistrements": 0,
    "likes": 4,
-   "temps_moyen_s": 5.0,
-   "sortie_3s": 0.614
+   "temps_moyen_s": 4.9,
+   "sortie_3s": 0.619
   },
   {
    "publie": "2026-12-14T21:07",
@@ -888,103 +899,103 @@
    "publie": "2026-12-15T08:05",
    "titre": "46 · Vis dans le pneu",
    "categorie": "vérifier soi-même",
-   "portee": 135,
+   "portee": 136,
    "vues": 159,
    "partages": 0,
    "enregistrements": 0,
    "likes": 2,
    "temps_moyen_s": 5.5,
-   "sortie_3s": 0.642
+   "sortie_3s": 0.649
   },
   {
    "publie": "2026-12-15T11:06",
    "titre": "48 · Quiz disques de frein",
    "categorie": "vérifier soi-même",
    "portee": 163,
-   "vues": 184,
+   "vues": 185,
    "partages": 0,
    "enregistrements": 0,
    "likes": 2,
    "temps_moyen_s": 7.2,
-   "sortie_3s": 0.578
+   "sortie_3s": 0.574
   },
   {
    "publie": "2026-12-15T15:04",
    "titre": "50 · Un seul phare neuf",
    "categorie": "vérifier soi-même",
-   "portee": 153,
-   "vues": 172,
+   "portee": 155,
+   "vues": 175,
    "partages": 0,
    "enregistrements": 0,
    "likes": 3,
-   "temps_moyen_s": 6.2,
-   "sortie_3s": 0.546
+   "temps_moyen_s": 6.1,
+   "sortie_3s": 0.552
   },
   {
    "publie": "2026-12-15T18:18",
    "titre": "51 · Une seule cle",
    "categorie": "vérifier soi-même",
-   "portee": 193,
-   "vues": 225,
+   "portee": 194,
+   "vues": 231,
    "partages": 0,
    "enregistrements": 0,
    "likes": 6,
-   "temps_moyen_s": 6.4,
-   "sortie_3s": 0.513
+   "temps_moyen_s": 6.3,
+   "sortie_3s": 0.518
   },
   {
    "publie": "2026-12-15T21:27",
    "titre": "52 · Moquette humide",
    "categorie": "vérifier soi-même",
    "portee": 149,
-   "vues": 173,
+   "vues": 175,
    "partages": 0,
    "enregistrements": 0,
    "likes": 4,
-   "temps_moyen_s": 5.0,
-   "sortie_3s": 0.63
+   "temps_moyen_s": 4.9,
+   "sortie_3s": 0.628
   },
   {
    "publie": "2026-12-16T08:18",
    "titre": "53 · Joint de porte dechire",
    "categorie": "vérifier soi-même",
-   "portee": 133,
-   "vues": 154,
+   "portee": 135,
+   "vues": 156,
    "partages": 0,
    "enregistrements": 0,
    "likes": 1,
    "temps_moyen_s": 3.9,
-   "sortie_3s": 0.612
+   "sortie_3s": 0.618
   },
   {
    "publie": "2026-12-16T15:05",
    "titre": "ADS01 · La fuite d huile",
    "categorie": "Mini-série",
-   "portee": 1106,
-   "vues": 1351,
+   "portee": 1112,
+   "vues": 1360,
    "partages": 0,
    "enregistrements": 1,
    "likes": 24,
    "temps_moyen_s": 13.2,
-   "sortie_3s": 0.332
+   "sortie_3s": 0.333
   },
   {
    "publie": "2026-12-16T18:06",
    "titre": "ADS02 · Les 34000 km",
    "categorie": "Mini-série",
-   "portee": 455,
-   "vues": 534,
+   "portee": 456,
+   "vues": 535,
    "partages": 0,
    "enregistrements": 0,
    "likes": 8,
-   "temps_moyen_s": 10.1,
-   "sortie_3s": 0.387
+   "temps_moyen_s": 10.2,
+   "sortie_3s": 0.386
   },
   {
    "publie": "2026-12-16T21:04",
    "titre": "ADS03 · Le double des cles",
    "categorie": "Mini-série",
-   "portee": 184,
+   "portee": 185,
    "vues": 229,
    "partages": 0,
    "enregistrements": 0,
@@ -996,85 +1007,265 @@
    "publie": "2026-12-17T08:06",
    "titre": "ADS04 · Eau dans le coffre",
    "categorie": "Mini-série",
-   "portee": 191,
-   "vues": 233,
+   "portee": 193,
+   "vues": 237,
    "partages": 0,
    "enregistrements": 0,
    "likes": 5,
-   "temps_moyen_s": 8.1,
-   "sortie_3s": 0.438
+   "temps_moyen_s": 8.2,
+   "sortie_3s": 0.439
   },
   {
    "publie": "2026-12-17T11:07",
    "titre": "ADS05 · La vis dans le pneu",
    "categorie": "Mini-série",
-   "portee": 735,
-   "vues": 775,
+   "portee": 739,
+   "vues": 781,
    "partages": 0,
    "enregistrements": 0,
    "likes": 16,
-   "temps_moyen_s": 10.7,
-   "sortie_3s": 0.372
+   "temps_moyen_s": 10.6,
+   "sortie_3s": 0.374
   },
   {
    "publie": "2026-12-17T15:05",
    "titre": "ADS06 · Les deux courroies",
    "categorie": "Mini-série",
-   "portee": 233,
-   "vues": 274,
+   "portee": 236,
+   "vues": 283,
    "partages": 0,
    "enregistrements": 0,
    "likes": 4,
-   "temps_moyen_s": 8.6,
-   "sortie_3s": 0.478
+   "temps_moyen_s": 8.5,
+   "sortie_3s": 0.479
   },
   {
    "publie": "2026-12-17T18:06",
    "titre": "ADS07 · Le phare neuf",
    "categorie": "Mini-série",
-   "portee": 1066,
-   "vues": 1252,
+   "portee": 1076,
+   "vues": 1262,
    "partages": 1,
    "enregistrements": 0,
    "likes": 14,
    "temps_moyen_s": 11.0,
-   "sortie_3s": 0.343
+   "sortie_3s": 0.342
   },
   {
    "publie": "2026-12-17T21:07",
    "titre": "ADS08 · La climatisation",
    "categorie": "Mini-série",
-   "portee": 241,
-   "vues": 287,
+   "portee": 264,
+   "vues": 314,
    "partages": 0,
    "enregistrements": 0,
    "likes": 5,
-   "temps_moyen_s": 7.5,
-   "sortie_3s": 0.49
+   "temps_moyen_s": 7.3,
+   "sortie_3s": 0.502
   },
   {
    "publie": "2026-12-18T08:06",
    "titre": "ADS09 · Le voyant moteur",
    "categorie": "Mini-série",
-   "portee": 414,
-   "vues": 516,
+   "portee": 430,
+   "vues": 538,
    "partages": 0,
    "enregistrements": 0,
-   "likes": 13,
-   "temps_moyen_s": 11.1,
-   "sortie_3s": 0.433
+   "likes": 14,
+   "temps_moyen_s": 10.8,
+   "sortie_3s": 0.444
   },
   {
    "publie": "2026-12-18T11:07",
    "titre": "ADS10 · Le vrai prix",
    "categorie": "Mini-série",
-   "portee": 169,
-   "vues": 185,
+   "portee": 190,
+   "vues": 226,
+   "partages": 0,
+   "enregistrements": 0,
+   "likes": 3,
+   "temps_moyen_s": 6.1,
+   "sortie_3s": 0.437
+  },
+  {
+   "publie": "2026-12-21T15:50",
+   "titre": "ADS11 · Le carnet trop parfait",
+   "categorie": "Mini-série",
+   "portee": 96,
+   "vues": 105,
    "partages": 0,
    "enregistrements": 0,
    "likes": 2,
+   "temps_moyen_s": 4.6,
+   "sortie_3s": 0.722
+  },
+  {
+   "publie": "2026-12-21T18:48",
+   "titre": "ADS13 · Les pneus uses d’un cote",
+   "categorie": "Mini-série",
+   "portee": 118,
+   "vues": 133,
+   "partages": 0,
+   "enregistrements": 0,
+   "likes": 2,
+   "temps_moyen_s": 10.1,
+   "sortie_3s": 0.43
+  },
+  {
+   "publie": "2026-12-21T18:49",
+   "titre": "ADS14 · L aimant qui ne tient pas",
+   "categorie": "Mini-série",
+   "portee": 114,
+   "vues": 121,
+   "partages": 0,
+   "enregistrements": 0,
+   "likes": 1,
+   "temps_moyen_s": 10.9,
+   "sortie_3s": 0.381
+  },
+  {
+   "publie": "2026-12-21T18:51",
+   "titre": "ADS12 · La carte grise pas a jour",
+   "categorie": "Mini-série",
+   "portee": 153,
+   "vues": 170,
+   "partages": 0,
+   "enregistrements": 0,
+   "likes": 2,
+   "temps_moyen_s": 9.1,
+   "sortie_3s": 0.349
+  },
+  {
+   "publie": "2026-12-21T18:52",
+   "titre": "ADS15 · Le disque creuse",
+   "categorie": "Mini-série",
+   "portee": 115,
+   "vues": 134,
+   "partages": 0,
+   "enregistrements": 0,
+   "likes": 1,
+   "temps_moyen_s": 10.0,
+   "sortie_3s": 0.31
+  },
+  {
+   "publie": "2026-12-21T20:32",
+   "titre": "54 · Frein a main trop haut",
+   "categorie": "vérifier soi-même",
+   "portee": 112,
+   "vues": 184,
+   "partages": 0,
+   "enregistrements": 0,
+   "likes": 5,
+   "temps_moyen_s": 10.3,
+   "sortie_3s": 0.244
+  },
+  {
+   "publie": "2026-12-21T20:33",
+   "titre": "55 · Pommeau lisse peu de km",
+   "categorie": "vérifier soi-même",
+   "portee": 88,
+   "vues": 122,
+   "partages": 0,
+   "enregistrements": 0,
+   "likes": 0,
+   "temps_moyen_s": 8.3,
+   "sortie_3s": 0.315
+  },
+  {
+   "publie": "2026-12-21T20:34",
+   "titre": "56 · Vis d’aile ecaillee",
+   "categorie": "vérifier soi-même",
+   "portee": 4,
+   "vues": 23,
+   "partages": 0,
+   "enregistrements": 0,
+   "likes": 0,
+   "temps_moyen_s": 6.8,
+   "sortie_3s": 0.136
+  },
+  {
+   "publie": "2026-12-21T20:35",
+   "titre": "57 · Boule d’attelage",
+   "categorie": "vérifier soi-même",
+   "portee": 68,
+   "vues": 121,
+   "partages": 0,
+   "enregistrements": 0,
+   "likes": 3,
+   "temps_moyen_s": 11.3,
+   "sortie_3s": 0.241
+  },
+  {
+   "publie": "2026-12-21T20:36",
+   "titre": "58 · Cloques sur l’aile",
+   "categorie": "LABO",
+   "portee": 2,
+   "vues": 5,
+   "partages": 0,
+   "enregistrements": 0,
+   "likes": 0,
+   "temps_moyen_s": 4.3,
+   "sortie_3s": 0
+  },
+  {
+   "publie": "2026-12-21T20:37",
+   "titre": "59 · Non fumeur trou dans le siege",
+   "categorie": "vérifier soi-même",
+   "portee": 114,
+   "vues": 130,
+   "partages": 0,
+   "enregistrements": 0,
+   "likes": 0,
+   "temps_moyen_s": 9.4,
+   "sortie_3s": 0.252
+  },
+  {
+   "publie": "2026-12-21T20:38",
+   "titre": "60 · Entretien a jour vidange 2022",
+   "categorie": "vérifier soi-même",
+   "portee": 35,
+   "vues": 54,
+   "partages": 0,
+   "enregistrements": 0,
+   "likes": 0,
+   "temps_moyen_s": 5.2,
+   "sortie_3s": 0.347
+  },
+  {
+   "publie": "2026-12-21T20:39",
+   "titre": "61 · Roue brulante apres l’essai",
+   "categorie": "vérifier soi-même",
+   "portee": 82,
+   "vues": 117,
+   "partages": 0,
+   "enregistrements": 0,
+   "likes": 1,
+   "temps_moyen_s": 6.5,
+   "sortie_3s": 0.425
+  },
+  {
+   "publie": "2026-12-21T20:40",
+   "titre": "62 · Eau dans le feu arriere",
+   "categorie": "vérifier soi-même",
+   "portee": 79,
+   "vues": 116,
+   "partages": 0,
+   "enregistrements": 0,
+   "likes": 0,
+   "temps_moyen_s": 6.3,
+   "sortie_3s": 0.314
+  },
+  {
+   "publie": "2026-12-21T20:41",
+   "titre": "63 · Pare chocs tenu par des colliers",
+   "categorie": "vérifier soi-même",
+   "portee": 102,
+   "vues": 117,
+   "partages": 0,
+   "enregistrements": 0,
+   "likes": 1,
    "temps_moyen_s": 6.0,
-   "sortie_3s": 0.408
+   "sortie_3s": 0.325
   }
  ],
  "abonnes": {
@@ -1090,18 +1281,19 @@
   "2026-12-17": 5874,
   "2026-12-18": 5875,
   "2026-12-19": 5874,
-  "2026-12-20": 5873
+  "2026-12-20": 5873,
+  "2026-12-21": 5873
  },
  "stories": {
-  "periode": "20/12 (3 stories programmées 08 h, 13 h, 16 h)",
+  "periode": "21/12 (3 stories programmées 08 h, 13 h, 16 h)",
   "nb": 3,
   "reponses": 0,
   "sorties_par_type": {
-   "conseil rapide": "18 % (S73, 74 vues à 14 h)",
-   "service": "21 % (S79, 62 vues à 9 h)",
-   "question au vendeur": "21 % (S76, 42 vues à 6 h)"
+   "conseil rapide": "27 % (S80, 88 vues à 15 h)",
+   "service": "23 % (S82, 62 vues à 9 h)",
+   "question au vendeur": "24 % (S81, 50 vues à 6 h)"
   },
-  "note": "Âges différents : comparer les vues à âge égal. 0 réponse, 0 partage ; stories seules = abonnés uniquement (1 non-abonné touché le 20/12)."
+  "note": "Âges différents : comparer les vues à âge égal. 0 réponse, 0 partage (3e jour de suite)."
  },
  "experiences": [
   {
@@ -1126,19 +1318,26 @@
    "id": "LABO",
    "titre": "Zoom arrière (58), boucle (63), puis question fréquente en bulle",
    "statut": "en attente (aucun Reel publié les 19 et 20/12)",
-   "lecture": "Critères : sortie < 40–45 %, temps moyen > 12 s à 48 h"
+   "lecture": "LABO 58 « zoom arrière » publié le 21/12 à 20 h 36 dans une rafale de 10 : 5 vues à 2 h, illisible ; relecture à 72 h. Prochain : « question fréquente en bulle » (23/12)."
   },
   {
    "id": "SANS-REEL",
    "titre": "Jours sans Reel (19 et 20/12)",
-   "statut": "confirmé (2 jours)",
-   "lecture": "Portée du compte 138 (20 non-abonnés) le 19/12 et 96 (1 non-abonné, partiel) le 20/12, contre 720–2 392 les 11–18/12 avec Reels."
+   "statut": "terminée le 21/12",
+   "lecture": "19–20/12 sans Reel : portée 138 et 116 (20 et 4 non-abonnés). 21/12 avec 15 Reels : 1 203 (1 114 non-abonnés, partiel)."
+  },
+  {
+   "id": "RAFALE",
+   "titre": "15 Reels le même jour (10 en 10 minutes)",
+   "statut": "hypothèse, lecture le 23/12 (48 h)",
+   "lecture": "À 1–7 h : portée médiane 96 par Reel, 56 = 4 et 58 = 2 ; sortie < 3 s sous 50 % pour 13 Reels sur 14 lisibles (ADS11 : 72 %)."
   }
  ],
  "actions": [
-  "20/12 : 2e jour sans Reel — réserve sans QC ≥ 95 à 18 h (10 Reels à 90–92). Seuls ADS11 et ADS12 (96) sont prêts, ajoutés à 18 h 22.",
-  "Décision Jurgen : laisser passer ADS11 le 21/12 à 18 h (sujet « papier », portée attendue faible) ou accepter exceptionnellement un Reel 91–92 à défaut visible (58 cloques).",
-  "Rien à reposter sur Facebook aujourd'hui (pas de Reel) ; profil YouYou Gt uniquement, jamais la Page YouYouclean.",
-  "Sans Reel, la portée tombe à 96–138 et les non-abonnés à 1–20 : ne jamais laisser le créneau de 18 h vide."
+  "21/12 : 15 Reels publiés (GO Jurgen) — portée du compte 1 203 (partiel) contre 116 la veille.",
+  "22/12 : un seul Reel, ADS16 à 18 h (seul en réserve) ; laisser mûrir les 15 Reels.",
+  "Astra : image 0 = un objet concret en grand + titre de 2 à 4 mots (ADS11 texte chargé : 72 % de sortie).",
+  "23/12 : relecture à 48 h des 15 Reels + LABO « question fréquente en bulle ».",
+  "À faire par Jurgen : publier les 15 Reels du 21/12 sur le profil Facebook YouYou Gt (liens dans le rapport du jour)."
  ]
 }
