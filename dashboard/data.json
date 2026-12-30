@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-29 21:55 (Europe/Paris)",
+ "maj": "2026-12-30 21:55 (Europe/Paris)",
  "source": "Windsor.ai, connecteur Instagram, compte @youyou_clean (essai Windsor : 30 jours d'historique maximum)",
  "compte": [
   {
@@ -444,14 +444,25 @@
   },
   {
    "date": "2026-12-29",
-   "portee": 1842,
-   "portee_abonnes": 113,
-   "portee_non_abonnes": 1742,
-   "vues": 2456,
+   "portee": 3014,
+   "portee_abonnes": 145,
+   "portee_non_abonnes": 2892,
+   "vues": 4290,
    "nouveaux_abonnes": 0,
    "taps_coordonnees": 0,
    "partages": 1,
    "enregistrements": 0
+  },
+  {
+   "date": "2026-12-30",
+   "portee": 3795,
+   "portee_abonnes": 148,
+   "portee_non_abonnes": 3696,
+   "vues": 5092,
+   "nouveaux_abonnes": 0,
+   "taps_coordonnees": 0,
+   "partages": 1,
+   "enregistrements": 1
   }
  ],
  "reels": [
@@ -1587,265 +1598,397 @@
    "publie": "2026-12-26T13:05",
    "titre": "ADS37 · Le liquide de frein noir",
    "categorie": "Mini-série",
-   "portee": 1100,
-   "vues": 1231,
+   "portee": 1107,
+   "vues": 1244,
    "partages": 0,
    "enregistrements": 0,
    "likes": 29,
    "temps_moyen_s": 9.0,
-   "sortie_3s": 0.368
+   "sortie_3s": 0.371
   },
   {
    "publie": "2026-12-26T15:05",
    "titre": "ADS38 · La date du pneu",
    "categorie": "Mini-série",
    "portee": 1093,
-   "vues": 1198,
+   "vues": 1209,
    "partages": 0,
    "enregistrements": 1,
    "likes": 33,
-   "temps_moyen_s": 10.5,
-   "sortie_3s": 0.403
+   "temps_moyen_s": 10.4,
+   "sortie_3s": 0.405
   },
   {
    "publie": "2026-12-26T18:05",
    "titre": "ADS39 · Le pneu use a l interieur",
    "categorie": "Mini-série",
-   "portee": 1100,
-   "vues": 1195,
+   "portee": 1106,
+   "vues": 1201,
    "partages": 0,
    "enregistrements": 1,
    "likes": 19,
    "temps_moyen_s": 9.7,
-   "sortie_3s": 0.375
+   "sortie_3s": 0.376
   },
   {
    "publie": "2026-12-26T21:05",
    "titre": "ADS40 · La jante noire de poussiere",
    "categorie": "Mini-série",
-   "portee": 1112,
-   "vues": 1175,
+   "portee": 1115,
+   "vues": 1184,
    "partages": 0,
    "enregistrements": 0,
    "likes": 5,
    "temps_moyen_s": 8.7,
-   "sortie_3s": 0.371
+   "sortie_3s": 0.372
   },
   {
    "publie": "2026-12-27T08:07",
    "titre": "ADS41 · Les pneus differents",
    "categorie": "Mini-série",
-   "portee": 1038,
-   "vues": 1126,
+   "portee": 1044,
+   "vues": 1134,
    "partages": 0,
    "enregistrements": 0,
    "likes": 16,
-   "temps_moyen_s": 8.2,
-   "sortie_3s": 0.379
+   "temps_moyen_s": 8.1,
+   "sortie_3s": 0.383
   },
   {
    "publie": "2026-12-27T11:05",
    "titre": "ADS42 · Le disque arriere rouille",
    "categorie": "Mini-série",
-   "portee": 560,
-   "vues": 601,
+   "portee": 562,
+   "vues": 608,
    "partages": 0,
    "enregistrements": 1,
    "likes": 9,
    "temps_moyen_s": 7.5,
-   "sortie_3s": 0.431
+   "sortie_3s": 0.434
   },
   {
    "publie": "2026-12-27T13:07",
    "titre": "ADS43 · La plaquette arriere usee",
    "categorie": "Mini-série",
-   "portee": 925,
-   "vues": 999,
+   "portee": 928,
+   "vues": 1005,
    "partages": 0,
    "enregistrements": 0,
    "likes": 21,
-   "temps_moyen_s": 8.1,
-   "sortie_3s": 0.349
+   "temps_moyen_s": 8.0,
+   "sortie_3s": 0.352
   },
   {
    "publie": "2026-12-27T15:07",
    "titre": "ADS44 · Le volant use",
    "categorie": "Mini-série",
-   "portee": 400,
-   "vues": 442,
+   "portee": 404,
+   "vues": 450,
    "partages": 0,
    "enregistrements": 1,
    "likes": 14,
-   "temps_moyen_s": 9.2,
-   "sortie_3s": 0.46
+   "temps_moyen_s": 9.1,
+   "sortie_3s": 0.464
   },
   {
    "publie": "2026-12-27T18:05",
    "titre": "ADS45 · Le liquide de refroidissement brun",
    "categorie": "Mini-série",
-   "portee": 1061,
-   "vues": 1194,
+   "portee": 1069,
+   "vues": 1204,
    "partages": 0,
    "enregistrements": 0,
    "likes": 42,
    "temps_moyen_s": 10.3,
-   "sortie_3s": 0.341
+   "sortie_3s": 0.346
   },
   {
    "publie": "2026-12-27T21:05",
    "titre": "ADS46 · Le soufflet de cardan dechire",
    "categorie": "Mini-série",
-   "portee": 170,
-   "vues": 179,
+   "portee": 192,
+   "vues": 225,
    "partages": 0,
    "enregistrements": 0,
    "likes": 3,
-   "temps_moyen_s": 6.0,
-   "sortie_3s": 0.515
+   "temps_moyen_s": 5.7,
+   "sortie_3s": 0.554
   },
   {
    "publie": "2026-12-28T08:05",
    "titre": "ADS47 · L etrier qui suinte",
    "categorie": "Mini-série",
-   "portee": 485,
-   "vues": 532,
+   "portee": 559,
+   "vues": 636,
    "partages": 0,
    "enregistrements": 0,
    "likes": 6,
-   "temps_moyen_s": 6.9,
-   "sortie_3s": 0.378
+   "temps_moyen_s": 6.5,
+   "sortie_3s": 0.425
   },
   {
    "publie": "2026-12-28T11:05",
    "titre": "ADS48 · Le pare brise fendu",
    "categorie": "Mini-série",
-   "portee": 131,
-   "vues": 144,
+   "portee": 153,
+   "vues": 185,
    "partages": 0,
    "enregistrements": 0,
-   "likes": 4,
-   "temps_moyen_s": 5.7,
-   "sortie_3s": 0.549
+   "likes": 6,
+   "temps_moyen_s": 6.0,
+   "sortie_3s": 0.589
   },
   {
    "publie": "2026-12-28T13:06",
    "titre": "ADS49 · La rotule de direction",
    "categorie": "Mini-série",
-   "portee": 152,
-   "vues": 156,
+   "portee": 216,
+   "vues": 262,
    "partages": 0,
    "enregistrements": 0,
    "likes": 1,
-   "temps_moyen_s": 6.0,
-   "sortie_3s": 0.32
+   "temps_moyen_s": 5.8,
+   "sortie_3s": 0.436
   },
   {
    "publie": "2026-12-28T15:06",
    "titre": "ADS50 · Le pneu craquele",
    "categorie": "Mini-série",
-   "portee": 176,
-   "vues": 193,
+   "portee": 194,
+   "vues": 216,
    "partages": 0,
    "enregistrements": 1,
    "likes": 3,
-   "temps_moyen_s": 6.9,
-   "sortie_3s": 0.542
+   "temps_moyen_s": 6.5,
+   "sortie_3s": 0.563
   },
   {
    "publie": "2026-12-28T18:06",
    "titre": "ADS51 · Le silencieux perce",
    "categorie": "Mini-série",
-   "portee": 136,
-   "vues": 139,
+   "portee": 156,
+   "vues": 168,
    "partages": 0,
    "enregistrements": 0,
-   "likes": 2,
-   "temps_moyen_s": 4.6,
-   "sortie_3s": 0.619
+   "likes": 3,
+   "temps_moyen_s": 4.5,
+   "sortie_3s": 0.636
   },
   {
    "publie": "2026-12-28T21:06",
    "titre": "ADS52 · Le siege use",
    "categorie": "Mini-série",
-   "portee": 116,
-   "vues": 127,
+   "portee": 133,
+   "vues": 155,
    "partages": 0,
    "enregistrements": 0,
    "likes": 1,
-   "temps_moyen_s": 6.8,
-   "sortie_3s": 0.522
+   "temps_moyen_s": 6.5,
+   "sortie_3s": 0.564
   },
   {
    "publie": "2026-12-29T08:06",
    "titre": "ADS53 · Les bornes de batterie",
    "categorie": "Mini-série",
-   "portee": 183,
-   "vues": 199,
+   "portee": 268,
+   "vues": 296,
    "partages": 0,
    "enregistrements": 1,
    "likes": 5,
-   "temps_moyen_s": 9.3,
-   "sortie_3s": 0.415
+   "temps_moyen_s": 8.8,
+   "sortie_3s": 0.449
   },
   {
    "publie": "2026-12-29T11:05",
    "titre": "ADS54 · Le bras de suspension rouille",
    "categorie": "Mini-série",
-   "portee": 153,
-   "vues": 163,
+   "portee": 178,
+   "vues": 192,
    "partages": 0,
    "enregistrements": 0,
    "likes": 1,
    "temps_moyen_s": 8.3,
-   "sortie_3s": 0.399
+   "sortie_3s": 0.376
   },
   {
    "publie": "2026-12-29T13:05",
    "titre": "ADS55 · Le disque bleui",
    "categorie": "Mini-série",
-   "portee": 1222,
-   "vues": 1326,
+   "portee": 1262,
+   "vues": 1371,
    "partages": 1,
    "enregistrements": 0,
    "likes": 26,
    "temps_moyen_s": 13.3,
-   "sortie_3s": 0.223
+   "sortie_3s": 0.225
   },
   {
    "publie": "2026-12-29T15:08",
    "titre": "ADS56 · La coupelle rouillee",
    "categorie": "Mini-série",
-   "portee": 138,
-   "vues": 139,
+   "portee": 157,
+   "vues": 158,
    "partages": 0,
    "enregistrements": 0,
    "likes": 1,
-   "temps_moyen_s": 4.8,
-   "sortie_3s": 0.409
+   "temps_moyen_s": 4.9,
+   "sortie_3s": 0.423
   },
   {
    "publie": "2026-12-29T18:06",
    "titre": "ADS57 · Le soufflet de cremaillere",
    "categorie": "Mini-série",
-   "portee": 112,
-   "vues": 120,
+   "portee": 163,
+   "vues": 185,
    "partages": 0,
    "enregistrements": 0,
    "likes": 2,
    "temps_moyen_s": 5.5,
-   "sortie_3s": 0.375
+   "sortie_3s": 0.466
   },
   {
    "publie": "2026-12-29T21:06",
    "titre": "ADS59 · Le pneu use sur les bords",
    "categorie": "Mini-série",
-   "portee": 31,
-   "vues": 109,
+   "portee": 485,
+   "vues": 530,
+   "partages": 0,
+   "enregistrements": 0,
+   "likes": 7,
+   "temps_moyen_s": 9.8,
+   "sortie_3s": 0.387
+  },
+  {
+   "publie": "2026-12-30T08:06",
+   "titre": "ADS60 · Le temoin d usure",
+   "categorie": "Mini-série",
+   "portee": 1025,
+   "vues": 1112,
+   "partages": 1,
+   "enregistrements": 0,
+   "likes": 13,
+   "temps_moyen_s": 13.1,
+   "sortie_3s": 0.2
+  },
+  {
+   "publie": "2026-12-30T08:14",
+   "titre": "ADS61 · Le bas de caisse rouille",
+   "categorie": "Mini-série",
+   "portee": 177,
+   "vues": 196,
    "partages": 0,
    "enregistrements": 0,
    "likes": 1,
-   "temps_moyen_s": 5.7,
-   "sortie_3s": 0.117
+   "temps_moyen_s": 9.2,
+   "sortie_3s": 0.393
+  },
+  {
+   "publie": "2026-12-30T08:16",
+   "titre": "ADS62 · Le passage de roue rouille",
+   "categorie": "Mini-série",
+   "portee": 154,
+   "vues": 170,
+   "partages": 0,
+   "enregistrements": 1,
+   "likes": 3,
+   "temps_moyen_s": 11.8,
+   "sortie_3s": 0.444
+  },
+  {
+   "publie": "2026-12-30T08:17",
+   "titre": "ADS63 · L echappement qui pend",
+   "categorie": "Mini-série",
+   "portee": 110,
+   "vues": 119,
+   "partages": 0,
+   "enregistrements": 0,
+   "likes": 1,
+   "temps_moyen_s": 6.1,
+   "sortie_3s": 0.426
+  },
+  {
+   "publie": "2026-12-30T08:18",
+   "titre": "ADS64 · La durite gonflee",
+   "categorie": "Mini-série",
+   "portee": 1065,
+   "vues": 1129,
+   "partages": 0,
+   "enregistrements": 0,
+   "likes": 7,
+   "temps_moyen_s": 9.1,
+   "sortie_3s": 0.317
+  },
+  {
+   "publie": "2026-12-30T08:19",
+   "titre": "ADS65 · Le bocal de direction",
+   "categorie": "Mini-série",
+   "portee": 312,
+   "vues": 351,
+   "partages": 0,
+   "enregistrements": 0,
+   "likes": 8,
+   "temps_moyen_s": 10.0,
+   "sortie_3s": 0.372
+  },
+  {
+   "publie": "2026-12-30T08:21",
+   "titre": "ADS66 · La conduite de frein rouillee",
+   "categorie": "Mini-série",
+   "portee": 268,
+   "vues": 287,
+   "partages": 0,
+   "enregistrements": 0,
+   "likes": 3,
+   "temps_moyen_s": 7.6,
+   "sortie_3s": 0.403
+  },
+  {
+   "publie": "2026-12-30T08:22",
+   "titre": "ADS67 · La mayonnaise sous le bouchon",
+   "categorie": "Mini-série",
+   "portee": 1258,
+   "vues": 1411,
+   "partages": 0,
+   "enregistrements": 0,
+   "likes": 16,
+   "temps_moyen_s": 11.6,
+   "sortie_3s": 0.247
+  },
+  {
+   "publie": "2026-12-30T08:23",
+   "titre": "ADS68 · La jante felee",
+   "categorie": "Mini-série",
+   "portee": 340,
+   "vues": 373,
+   "partages": 0,
+   "enregistrements": 0,
+   "likes": 7,
+   "temps_moyen_s": 10.5,
+   "sortie_3s": 0.303
+  },
+  {
+   "publie": "2026-12-30T08:25",
+   "titre": "ADS69 · Le temoin d airbag",
+   "categorie": "Mini-série",
+   "portee": 135,
+   "vues": 149,
+   "partages": 0,
+   "enregistrements": 0,
+   "likes": 6,
+   "temps_moyen_s": 7.9,
+   "sortie_3s": 0.399
+  },
+  {
+   "publie": "2026-12-30T21:07",
+   "titre": "ADS71 · La sangle de ceinture coupee",
+   "categorie": "Mini-série",
+   "portee": 13,
+   "vues": 114,
+   "partages": 0,
+   "enregistrements": 0,
+   "likes": 1,
+   "temps_moyen_s": 2.5,
+   "sortie_3s": 0.065
   }
  ],
  "abonnes": {
@@ -1867,18 +2010,19 @@
   "2026-12-26": 5874,
   "2026-12-27": 5875,
   "2026-12-28": 5875,
-  "2026-12-29": 5873
+  "2026-12-29": 5873,
+  "2026-12-30": 5871
  },
  "stories": {
-  "periode": "29/12 (3 stories : 08 h, 13 h, 16 h)",
+  "periode": "30/12 (3 stories : 08 h, 13 h, 16 h)",
   "nb": 3,
   "reponses": 0,
   "sorties_par_type": {
-   "conseil rapide": "30 % (S100, 71 vues à 14 h)",
-   "service": "18 % (S106, 61 vues à 9 h)",
-   "question au vendeur": "18 % (S103, 57 vues à 6 h)"
+   "conseil rapide": "22 % (S107, 79 vues à 14 h)",
+   "service": "19 % (S109, 52 vues à 9 h)",
+   "question au vendeur": "30 % (S108, 37 vues à 6 h)"
   },
-  "note": "0 réponse, 0 partage ; 2e jour de suite : le conseil rapide perd le plus de monde (26 % le 28/12, 30 % le 29/12)."
+  "note": "0 réponse, 0 partage ; S107 pince les durites = la plus vue ; la question au vendeur, la plus jeune, perd le plus de monde."
  },
  "experiences": [
   {
@@ -1902,8 +2046,8 @@
   {
    "id": "DIFFUSION",
    "titre": "Baisse de diffusion à 6 Reels/jour ?",
-   "statut": "échec du critère : signalé à Jurgen (volume inchangé sans lui)",
-   "lecture": "À 25–38 h : ADS47–52 = 485 / 131 / 152 / 176 / 136 / 116 (médiane 144) contre ADS41–46 au même âge = 1 023 / 535 / 890 / 371 / 1 014 / 170 (médiane 712) : −80 %. Portée du compte 28/12 = 1 686 contre 6 237 le 22/12."
+   "statut": "critère raté, en remontée",
+   "lecture": "Médiane à 25–38 h : ADS41–46 712 → ADS47–52 144 → ADS53–59 223 (hors ADS55 178, objectif 300). Portée du compte 30/12 3 795 (partielle) contre 1 686 le 28/12."
   },
   {
    "id": "D-BULLE",
@@ -1914,8 +2058,8 @@
   {
    "id": "D-SPLIT",
    "titre": "Écran partagé « Laquelle tu achètes ? » à l'image 0",
-   "statut": "en cours : ADS55 très prometteur à 9 h, juger à 24 h le 30/12",
-   "lecture": "ADS55 « Laquelle tu achètes ? » (disque sain A / bleui B) : 1 222 de portée et 22,3 % de sortie à 9 h, la meilleure sortie de tous les ADS ; les 5 autres Reels du 29/12 : 112–183 à 4–14 h. ADS61 et ADS67 à venir."
+   "statut": "en cours, 1 Reel sur 2 jusqu'au 05/01 ; jugement à 48 h le 31/12",
+   "lecture": "ADS55 disque bleui à 33 h : 1 262 / 22,5 % (sortie réussie) mais 0 commentaire de tiers ; ADS67 huile laiteuse 1 258 / 24,7 % et ADS61 rouille 177 / 39,3 % à 13,5 h."
   },
   {
    "id": "3D",
@@ -1967,10 +2111,10 @@
   }
  ],
  "actions": [
-  "29/12 : 6/6 Reels publiés (ADS53–57, ADS59), 3/3 stories. Portée du compte 1 842 (partiel) ; 28/12 complet : 1 686 (6 237 le 22/12).",
-  "Meilleur : ADS55 disque bleui en écran partagé « Laquelle tu achètes ? », 1 222 de portée et 22,3 % de sortie à 9 h (test D). Moins bons jugeables : ADS52 siège 116 / 52,2 % et ADS48 pare-brise 131 / 54,9 % à 25–35 h.",
-  "Diffusion en chute : médiane ADS47–52 à 24–38 h = 144 contre 712 pour ADS41–46 (−80 %). À décider par Jurgen (volume, rythme) ; la tâche ne change rien.",
-  "BRIEF-ASTRA v12.5 : défaut en fines lignes sur fond sombre à éviter (fissure grossie en bande épaisse et colorée).",
-  "À publier à la main sur le profil Facebook YouYou Gt (jamais la Page YouYouclean) : ADS55 https://jurgenui-ux.github.io/youyouclean-media/media/ADS55-le-disque-bleui/reel.mp4"
+  "30/12 : 2 créneaux Reel (rafale de 08 h ADS60–69 demandée par Jurgen + ADS71 à 21 h), 11 Reels en tout ; 3/3 stories. Portée du compte 3 795 (partielle, cache Windsor).",
+  "Meilleur jugeable (≥ 24 h) : ADS55 disque bleui en écran partagé, 1 262 de portée et 22,5 % de sortie à 33 h. Moins bons : ADS56 coupelle rouillée 157 et ADS57 soufflet noir 163 / 46,6 %.",
+  "Rafale du 30/12 à 13,6 h : contraste net ADS67 1 258, ADS64 1 065, ADS60 1 025 contre rouille 154–268 (jugement à 24 h demain).",
+  "BRIEF-ASTRA v14.1 : la demande type ne cite plus la rouille ; aucune nouvelle règle A ce soir.",
+  "À publier à la main sur le profil Facebook YouYou Gt (jamais la Page YouYouclean) : ADS67 https://jurgenui-ux.github.io/youyouclean-media/media/ADS67-la-mayonnaise-sous-le-bouchon/reel.mp4 et ADS60 https://jurgenui-ux.github.io/youyouclean-media/media/ADS60-le-temoin-d-usure/reel.mp4"
  ]
 }
