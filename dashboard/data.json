@@ -1,6 +1,6 @@
 {
- "maj": "2026-12-31 21:55 (Europe/Paris)",
- "source": "Windsor.ai, connecteur Instagram, compte @youyou_clean (essai Windsor : 30 jours d'historique maximum)",
+ "maj": "2027-01-01 21:55 (Europe/Paris)",
+ "source": "Windsor.ai : lectures suspendues le 01/01 (forfait Free, 2 comptes pour 1 inclus) ; chiffres du dernier relevé (31/12 21:55, cache)",
  "compte": [
   {
    "date": "2026-11-19",
@@ -2201,10 +2201,10 @@
   }
  ],
  "actions": [
-  "31/12 : 5 Reels sur 6 (18 h raté : ADS76, erreur Windsor), 3/3 stories. Portée du compte 4 127 (partielle, cache Windsor) contre 3 387 en moyenne du 24 au 30/12.",
-  "Meilleur jugeable (≥ 24 h) : ADS67 huile laiteuse, 1 290 de portée et 25,3 % de sortie à 37,6 h. Moins bon : ADS63 échappement rouillé, 110 / 42,6 %.",
-  "Prometteurs (< 24 h, non jugés) : ADS74 plaquette 1 739 à 9 h, ADS72 amortisseur 1 464 à 14 h.",
-  "Astra à l'arrêt : quota ChatGPT épuisé jusqu'au 06/01 ; réserve 34 Reels (≈ 5,5 jours).",
-  "À publier sur le profil Facebook YouYou Gt : ADS72, ADS73, ADS74, ADS75, ADS77 (liens dans le rapport du jour)."
+  "01/01 : 6 Reels sur 6 (ADS82, ADS86, ADS90, ADS100, ADS83, ADS76), 3/3 stories. Aucun chiffre relevé ce soir.",
+  "Windsor bloque les lectures : passer à l'offre Basic ou retirer un des 2 comptes connectés (Instagram + Facebook) — décision de Jurgen.",
+  "Meilleur dernier relevé jugeable (≥ 24 h) : ADS67 huile laiteuse, 1 290 de portée / 25,3 % de sortie à 37,6 h. ADS72 et ADS74 à juger au retour des chiffres.",
+  "Réserve : 18 Reels (≈ 3 jours, jusqu'au 04/01) ; quota Astra de retour le 06/01 → risque de créneaux vides le 05/01.",
+  "À publier sur le profil Facebook YouYou Gt : ADS82, ADS86, ADS90, ADS100, ADS83, ADS76 (liens dans le rapport du 01/01)."
  ]
 }
